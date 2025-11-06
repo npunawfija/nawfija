@@ -152,9 +152,9 @@ const Index = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {quickLinks.map((link) => (
-              <Card key={link.title} className="group hover:shadow-lg transition-all duration-300 hover:-translate-y-1 border-none shadow-md">
+              <Card key={link.title} className="group hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-primary/10 shadow-md rounded-2xl bg-white/90 backdrop-blur-sm">
                 <CardHeader>
-                  <div className={`w-12 h-12 rounded-lg bg-gradient-to-br ${link.color} flex items-center justify-center mb-4`}>
+                  <div className={`w-12 h-12 rounded-lg bg-gradient-to-br ${link.color} flex items-center justify-center mb-4 group-hover:scale-110 transition-transform`}>
                     <link.icon className="h-6 w-6 text-white" />
                   </div>
                   <CardTitle className="text-xl group-hover:text-primary transition-colors">
